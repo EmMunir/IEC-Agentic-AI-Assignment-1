@@ -1,0 +1,11 @@
+[project]
+name = "chef-bot"
+version = "0.1.0"
+description = "A beginner-friendly meal-planning AI agent: a model, three tools, and a loop."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openai",
+    "python-dotenv",
+    "httpx",
+]
